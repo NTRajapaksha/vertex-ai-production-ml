@@ -67,7 +67,6 @@ Input Features (12 features)
 
 | Metric | Value |
 |--------|-------|
-| Model Accuracy | 78% |
 | Inference Latency | <200ms |
 | Training Dataset | 5M+ records |
 | Feature Count | 12 features |
